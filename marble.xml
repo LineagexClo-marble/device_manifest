@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="marble" fetch="https://github.com/LineagexClo-marble" />
+
+    <!-- Device -->
+    <project path="device/xiaomi/marble" name="android_device_xiaomi_marble" remote="marble" revision="cnb" />
+    <project path="device/xiaomi/sm8450-common" name="android_device_xiaomi_sm8450-common" remote="marble" revision="lineage-24.0" />
+
+    <!-- Vendor -->
+    <project path="vendor/xiaomi/marble" name="proprietary_vendor_xiaomi_marble" remote="marble" revision="lineage-24.0" />
+    <project path="vendor/xiaomi/sm8450-common" name="proprietary_vendor_xiaomi_sm8450-common" remote="marble" revision="lineage-24.0" />
+
+    <!-- Kernel -->
+    <project path="kernel/xiaomi/sm8450" name="android_kernel_xiaomi_sm8450" remote="marble" revision="lineage-24.0" />
+    <project path="kernel/xiaomi/sm8450-devicetrees" name="android_kernel_xiaomi_sm8450-devicetrees" remote="marble" revision="lineage-24.0" />
+    <project path="kernel/xiaomi/sm8450-modules" name="android_kernel_xiaomi_sm8450-modules" remote="marble" revision="lineage-24.0" />
+
+    <!-- Hardware (includes IR HAL, Dolby app, vibrator fixes) -->
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="marble" revision="lineage-24.0" />
+
+    <!-- QCOM Display / Audio HALs (sm8450) -->
+    <project path="hardware/qcom-caf/sm8450/display" name="android_hardware_qcom_display" remote="marble" revision="cnb-8450" />
+    <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="marble" revision="cnb-8450" />
+    <project path="hardware/qcom-caf/sm8450/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="marble" revision="cnb-8450" />
+    <project path="hardware/qcom-caf/sm8450/audio/agm" name="android_vendor_qcom_opensource_agm" remote="lineage" revision="lineage-24.0-caf-sm8450" />
+    <project path="hardware/qcom-caf/sm8450/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" remote="lineage" revision="lineage-24.0-caf-sm8450" />
+
+    <!-- QCOM Common -->
+    <remove-project name="android_device_qcom_common" />
+    <project path="device/qcom/common" name="device_qcom_common" remote="marble" revision="cnb">
+        <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
+        <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8996/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8996/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8998/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8998/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm660/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm845/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sdm845/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8150/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8250/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8350/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+        <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8450/audio/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8450/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
+        <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8450-6.6/audio/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8450-6.6/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8450-6.6/Android.bp" />
+        <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8550/audio/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8550/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
+        <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8650/audio/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8650/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
+        <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8750/audio/Android.mk" />
+        <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8750/Android.mk" />
+        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
+    </project>
+
+    <remove-project name="proprietary_vendor_qcom_common" />
+    <project path="vendor/qcom/common" name="vendor_qcom_common" remote="marble" revision="cnb" />
+
+    <!-- SEPolicy -->
+    <remove-project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8450" />
+    <project path="device/qcom/sepolicy_vndr/sm8450" name="device_qcom_sepolicy_vndr-sm8450" remote="marble" revision="bka-8450" />
+
+    <remove-project name="android_device_neoteric_sepolicy" />
+    <project path="device/neoteric/sepolicy" name="device_neoteric_sepolicy" remote="marble" revision="cnb" />
+
+    <!-- NXP NFC -->
+    <remove-project name="platform/vendor/nxp/opensource/halimpl" />
+    <project path="vendor/nxp/opensource/halimpl" name="vendor_nxp_opensource_halimpl" remote="marble" revision="cnb">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-vendor-product.mk" src="nfc_vendor_product.mk" />
+    </project>
+
+    <remove-project name="platform/vendor/nxp/opensource/libnfc_halimpl_extn" />
+    <project path="vendor/nxp/opensource/libnfc_halimpl_extn" name="vendor_nxp_opensource_libnfc_halimpl_extn" remote="marble" revision="cnb" />
+
+</manifest>
