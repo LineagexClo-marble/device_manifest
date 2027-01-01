@@ -7,7 +7,7 @@
     <project path="device/xiaomi/marble" name="android_device_xiaomi_marble-6.6" remote="marble" revision="cnb" />
 
     <!-- Vendor (decommonised 6.6) -->
-    <project path="vendor/xiaomi/marble" name="proprietary_vendor_xiaomi_marble-6.6" remote="marble" revision="lineage-24.2" />
+    <project path="vendor/xiaomi/marble" name="proprietary_vendor_xiaomi_marble-6.6" remote="marble" revision="cnb" />
 
     <!-- Kernel 6.6 (Kleaf/Bazel) -->
     <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="android_kernel_xiaomi_marble-6.6" remote="marble" revision="lineage-24.2" />
@@ -16,14 +16,22 @@
     <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="android_kernel_xiaomi_marble-modules-6.6" remote="marble" revision="lineage-24.2" />
 
     <!-- Hardware Xiaomi -->
-    <project path="hardware/xiaomi" name="android_hardware_xiaomi-6.6" remote="marble" revision="lineage-24.2" />
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi-6.6" remote="marble" revision="cnb" />
 
-    <!-- QCOM Display / Audio HALs (sm8450-6.6) -->
-    <project path="hardware/qcom-caf/sm8450-6.6/display" name="android_hardware_qcom_display-6.6" remote="marble" revision="lineage-24.0-caf-sm8450-6.6" />
-    <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="marble" revision="lineage-24.0-caf-sm8450-6.6" />
-    <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx-6.6" remote="marble" revision="lineage-24.0-caf-sm8450-6.6" />
-    <project path="hardware/qcom-caf/sm8450-6.6/audio/agm" name="android_vendor_qcom_opensource_agm" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
-    <project path="hardware/qcom-caf/sm8450-6.6/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
+    <!-- QCOM Display HALs (sm8450-6.6) -->
+    <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="android_vendor_qcom_opensource_display-core-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/display/intf" name="android_vendor_qcom_opensource_display-intf-6.6" remote="marble" revision="cnb" />
+
+    <!-- QCOM Audio HALs (sm8450-6.6) -->
+    <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/audio/agm" name="android_vendor_qcom_opensource_agm-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices-6.6" remote="marble" revision="cnb" />
+
+    <!-- QCOM Data IPA (sm8450-6.6) -->
+    <project path="hardware/qcom-caf/sm8450-6.6/data-ipa-cfg-mgr" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr-6.6" remote="marble" revision="cnb" />
+    <project path="hardware/qcom-caf/sm8450-6.6/dataipa" name="android_vendor_qcom_opensource_dataipa-6.6" remote="marble" revision="cnb" />
 
     <!-- QCOM Common -->
     <remove-project name="android_device_qcom_common" />
@@ -64,9 +72,9 @@
     <remove-project name="proprietary_vendor_qcom_common" />
     <project path="vendor/qcom/common" name="vendor_qcom_common" remote="marble" revision="cnb" />
 
-    <!-- SEPolicy -->
-    <remove-project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8450" />
-    <project path="device/qcom/sepolicy_vndr/sm8450" name="device_qcom_sepolicy_vndr-sm8450" remote="marble" revision="bka-8450" />
+    <!-- SEPolicy (6.6 family uses sm8750 sepolicy_vndr) -->
+    <remove-project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8750" />
+    <project path="device/qcom/sepolicy_vndr/sm8750" name="device_qcom_sepolicy_vndr-sm8750-6.6" remote="marble" revision="cnb" />
 
     <remove-project name="android_device_neoteric_sepolicy" />
     <project path="device/neoteric/sepolicy" name="device_neoteric_sepolicy" remote="marble" revision="cnb" />
