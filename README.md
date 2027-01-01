@@ -1,3 +1,12 @@
+## Branches
+
+| Branch | Kernel |
+| --- | --- |
+| `cnb` | 5.10 |
+| `cnb-6.6` | 6.6 |
+
+Use only one of them at a time.
+
 ## Requirements
 
 Before you begin, ensure your system meets the following requirements:
@@ -32,3 +41,4 @@ Before you begin, ensure your system meets the following requirements:
 - Codename: marble
 - Platform: Qualcomm Snapdragon 7+ Gen 2 (SM7475)
 - ROM: Neoteric-OS (`cnb`)
+- Kernel: 5.10
