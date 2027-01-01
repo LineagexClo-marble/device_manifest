@@ -82,6 +82,10 @@
 
     <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="android_vendor_qcom_opensource_audio-hal_st-hal-ar" remote="lineage" />
 
+    <!-- SEPolicy (unmodified LineageOS sm8750) -->
+    <remove-project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8750" />
+    <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr" remote="lineage" revision="lineage-24.0-caf-sm8750" />
+
     <!-- MiuiCamera -->
     <project path="device/xiaomi/miuicamera-marble" name="fiqri19102002/android_device_xiaomi_miuicamera-marble" remote="github" revision="lineage-24.2" />
     <project path="vendor/xiaomi/miuicamera-marble" name="fiqri19102002/proprietary_vendor_xiaomi_miuicamera-marble" remote="github" revision="lineage-24.2" />
