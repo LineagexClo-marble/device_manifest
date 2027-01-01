@@ -11,9 +11,9 @@
 
     <!-- Kernel 6.6 (Kleaf/Bazel) -->
     <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="android_kernel_xiaomi_marble-6.6" remote="marble" revision="lineage-24.2" />
-    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-build" name="android_kernel_xiaomi_marble-build-6.6" remote="marble" revision="cnb" />
-    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-devicetrees" name="android_kernel_xiaomi_marble-devicetrees-6.6" remote="marble" revision="cnb" />
-    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="android_kernel_xiaomi_marble-modules-6.6" remote="marble" revision="cnb" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-build" name="android_kernel_xiaomi_marble-build-6.6" remote="marble" revision="lineage-24.2" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-devicetrees" name="android_kernel_xiaomi_marble-devicetrees-6.6" remote="marble" revision="lineage-24.2" />
+    <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="android_kernel_xiaomi_marble-modules-6.6" remote="marble" revision="lineage-24.2" />
 
     <!-- Kernel 6.6 platform (build system, GKI common and prebuilts) -->
     <project path="kernel/platform/kernel-6.6/build/kernel" name="kernel/build" revision="main-kernel-build-2024" remote="aosp" groups="kernel-platform,kernel-platform-66">
