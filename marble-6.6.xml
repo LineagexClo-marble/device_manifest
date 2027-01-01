@@ -121,6 +121,10 @@
     <remove-project name="proprietary_vendor_qcom_common" />
     <project path="vendor/qcom/common" name="vendor_qcom_common" remote="marble" revision="cnb" />
 
+    <!-- Power HAL (Rust) -->
+    <remove-project name="android_vendor_qcom-opensource_power" />
+    <project path="vendor/qcom/opensource/power" name="vendor_qcom_opensource_power" remote="marble" revision="cnb" />
+
     <!-- SEPolicy (6.6 family uses sm8750 sepolicy_vndr) -->
     <remove-project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8750" />
     <project path="device/qcom/sepolicy_vndr/sm8750" name="device_qcom_sepolicy_vndr-sm8750-6.6" remote="marble" revision="cnb" />
