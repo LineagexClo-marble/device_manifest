@@ -69,6 +69,9 @@
     <!-- Hardware Xiaomi -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="marble" revision="cnb" />
 
+    <!-- Dolby -->
+    <project path="hardware/dolby" name="hardware_dolby" remote="marble" revision="cnb" />
+
     <!-- QCOM Display HALs (sm8450-6.6) -->
     <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display-6.6" remote="marble" revision="cnb" />
     <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="android_vendor_qcom_opensource_display-core-6.6" remote="marble" revision="cnb" />
